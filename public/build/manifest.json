@@ -1,0 +1,57 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-C6BDjqb1.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BHpz8eg2.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/layouts/Dashboard.vue"
+    ],
+    "css": [
+      "assets/app-B3V3eMpm.css"
+    ]
+  },
+  "resources/js/helper/custom-switcher.min.js": {
+    "file": "assets/custom-switcher.min-pPUYd9Ng.js",
+    "name": "custom-switcher.min",
+    "src": "resources/js/helper/custom-switcher.min.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/helper/custom.js": {
+    "file": "assets/custom-DUHhtPIq.js",
+    "name": "custom",
+    "src": "resources/js/helper/custom.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/helper/defaultmenu.min.js": {
+    "file": "assets/defaultmenu.min-BvCd7OcL.js",
+    "name": "defaultmenu.min",
+    "src": "resources/js/helper/defaultmenu.min.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/layouts/Dashboard.vue": {
+    "file": "assets/Dashboard-YPENn84N.js",
+    "name": "Dashboard",
+    "src": "resources/js/layouts/Dashboard.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "dynamicImports": [
+      "resources/js/helper/defaultmenu.min.js",
+      "resources/js/helper/custom.js",
+      "resources/js/helper/custom-switcher.min.js"
+    ]
+  },
+  "resources/scss/app.scss": {
+    "file": "assets/app-l0sNRNKZ.js",
+    "name": "app",
+    "src": "resources/scss/app.scss",
+    "isEntry": true
+  }
+}
